@@ -2,9 +2,6 @@
 .venv/
 venv/
 
-# Дані варіанта не здаються
-variants/
-
 # Python / Jupyter
 __pycache__/
 *.pyc
